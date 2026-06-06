@@ -60,7 +60,7 @@ export const App = () => {
           duration: 3500,
         }} 
       />
-      <Router>
+      <Router basename="/math-quest">
       <Routes>
         {/* Wrap all application views with the global Layout */}
         <Route element={<Layout />}>
